@@ -16,10 +16,10 @@ How to run this backend:
 4) pip install -r requirements.txt
 (this command is used to install all the dependients (requirements) from the requirements.txt file.)
 
-5) $env:MAIL_USERNAME = "giri74428@gmail.com"
+5) $env:MAIL_USERNAME = "your otp email mail id"
 (this command is used to set the email for otp verification sir.)
 
-6) $env:MAIL_PASSWORD = "soad jqmk rpvg ocbt"
+6) $env:MAIL_PASSWORD = "your password"
 (this command is used to set the secret key for accessing the google cloud verification service sir.)
 
 7) python complete_backend.py
